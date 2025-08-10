@@ -1,0 +1,10 @@
+target
+.git
+.gitignore
+Dockerfile
+README.md
+HELP.md
+*.iml
+.idea/
+*.log
+*.class
